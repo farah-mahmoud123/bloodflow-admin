@@ -1,0 +1,33 @@
+.rep { padding: 20px 24px; display: flex; flex-direction: column; gap: 16px; }
+.rep__intro { margin: -8px 0 0; font-size: 13px; color: var(--color-muted); }
+.rep__notice { margin: 0; padding: 8px 12px; font-size: 12px; border-radius: 6px; background: #eff6ff; color: var(--color-info); }
+.rep__stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+
+.rep__filters { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 14px; }
+.rep__filters label { display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 600; }
+.rep__filters input,
+.rep__filters select {
+  padding: 10px 12px; font-size: 13px; background: var(--color-surface);
+  border: 1px solid var(--color-border); border-radius: 8px;
+}
+
+.rep__table { min-width: 820px; font-size: 13px; }
+.rep__table td { vertical-align: top; }
+.rep__table small { color: var(--color-muted); }
+.rep__empty { padding: 32px 0; text-align: center; font-size: 13px; }
+
+.rep__pagination {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+  margin-top: 12px; font-size: 12px; color: var(--color-muted);
+}
+.rep__pagination div { display: flex; gap: 8px; }
+
+@media (max-width: 1100px) {
+  .rep__stats { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 700px) {
+  .rep { padding: 16px; }
+  .rep__stats { grid-template-columns: 1fr; }
+  .rep__filters { grid-template-columns: 1fr; }
+}

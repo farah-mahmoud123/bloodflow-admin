@@ -1,0 +1,47 @@
+.dashboard { padding: 20px 24px; display: flex; flex-direction: column; gap: 16px; }
+
+.dashboard__banner {
+  display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  padding: 8px 12px; border-radius: 6px; font-size: 12px; color: var(--color-muted);
+  background: #eef2f7; border: 1px solid var(--color-border);
+}
+
+.dashboard__stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.dashboard__row { display: grid; grid-template-columns: 3fr 2fr; gap: 14px; }
+
+.panel { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 10px; padding: 16px; }
+.panel h2 { margin: 0 0 6px; font-size: 16px; }
+.panel__hint { margin: 0 0 12px; font-size: 12px; color: var(--color-muted); }
+.panel__title-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.panel__title-row a { font-size: 12px; font-weight: 600; color: var(--color-brand-navy); }
+.panel__count { color: var(--color-danger); font-size: 12px; }
+
+.inventory-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 20px; }
+.inventory-grid__label { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 6px; }
+.bar { height: 5px; background: var(--color-border); border-radius: 3px; }
+.bar__fill { height: 100%; background: var(--color-brand-navy); border-radius: 3px; }
+
+.list { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-direction: column; gap: 10px; font-size: 12px; }
+.list small { color: var(--color-muted); }
+
+.table-scroll { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.table th { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--color-border); }
+.table td { padding: 10px 6px; }
+.table__emergency { color: var(--color-danger); }
+
+.btn { padding: 9px 18px; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer; }
+.btn--primary { background: var(--color-brand-red); color: #fff; border: 1px solid var(--color-brand-red); }
+.btn--secondary { background: var(--color-surface); color: var(--color-brand-navy); border: 1px solid var(--color-border); }
+.btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+@media (max-width: 1100px) {
+  .dashboard__stats { grid-template-columns: repeat(2, 1fr); }
+  .dashboard__row { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  .dashboard { padding: 16px; }
+  .dashboard__stats { grid-template-columns: 1fr; }
+  .inventory-grid { grid-template-columns: 1fr; }
+}

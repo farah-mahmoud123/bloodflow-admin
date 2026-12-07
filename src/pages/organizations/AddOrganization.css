@@ -1,0 +1,36 @@
+.orgf { padding: 20px 24px; display: flex; flex-direction: column; gap: 16px; }
+.orgf__intro { margin: -8px 0 0; font-size: 13px; color: var(--color-muted); }
+.orgf__layout { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
+
+.orgf__fields { display: flex; flex-direction: column; gap: 12px; }
+.orgf__fields label { display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 600; }
+.orgf__fields input,
+.orgf__fields select {
+  padding: 10px 12px; font-size: 13px; background: var(--color-surface);
+  border: 1px solid var(--color-border); border-radius: 8px;
+}
+.orgf__fields small { font-weight: 400; color: var(--color-muted); }
+
+.orgf__file {
+  display: flex; flex-direction: column; gap: 4px; padding: 10px 12px; margin-bottom: 8px;
+  background: var(--color-page); border-radius: 8px; font-size: 13px;
+}
+.orgf__file span { font-size: 12px; }
+.orgf__file input { font-size: 12px; }
+.orgf__ok { color: var(--color-success); }
+.orgf__warn { color: var(--color-warning); }
+.orgf__strong { font-weight: 600; font-size: 13px; }
+.orgf__evidence h3 { margin: 16px 0 4px; font-size: 14px; }
+.orgf .orgf__error { color: var(--color-danger); font-size: 12px; font-weight: 400; }
+.orgf__success { margin-top: 12px; font-size: 13px; color: var(--color-success); }
+
+.orgf__actions { display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
+.orgf__actions a { text-decoration: none; }
+
+@media (max-width: 900px) {
+  .orgf__layout { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  .orgf { padding: 16px; }
+}
