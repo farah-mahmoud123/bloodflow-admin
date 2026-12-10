@@ -1,0 +1,13 @@
+:root {
+  --color-brand-red: #a80f24;
+  --color-brand-navy: #173653;
+  --color-page: #f4f7fa;
+  --color-surface: #ffffff;
+  --color-success: #0f766e;
+  --color-warning: #b45309;
+  --color-danger: #b91c1c;
+  --color-info: #2563eb;
+  --color-muted: #64748b;
+  /* PROPOSED in the PDF: needs UX approval */
+  --color-border: #e2e8f0;
+}

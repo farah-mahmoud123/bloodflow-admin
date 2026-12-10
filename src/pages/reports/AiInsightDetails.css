@@ -1,0 +1,25 @@
+.ai { padding: 20px 24px; display: flex; flex-direction: column; gap: 16px; }
+.ai__intro { margin: -8px 0 0; font-size: 13px; color: var(--color-muted); }
+.ai__stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.ai__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
+
+.ai__text { margin: 12px 0; font-size: 13px; }
+.ai__badge { color: var(--color-warning); font-weight: 600; font-size: 13px; margin: 0 0 8px; }
+h2.ai__badge { font-size: 16px; }
+.ai__meter { height: 6px; border-radius: 3px; background: #ffedd5; margin-bottom: 8px; }
+.ai__list { list-style: none; margin: 12px 0; padding: 0; display: flex; flex-direction: column; gap: 10px; font-size: 13px; }
+.ai__meta { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0 0 8px; font-size: 12px; color: var(--color-muted); }
+.ai__followup { margin: 0; font-size: 13px; font-weight: 600; }
+
+@media (max-width: 1100px) {
+  .ai__stats { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 900px) {
+  .ai__grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  .ai { padding: 16px; }
+  .ai__stats { grid-template-columns: 1fr; }
+}

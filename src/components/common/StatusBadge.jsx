@@ -1,0 +1,8 @@
+import './common.css'
+
+// tone: 'danger' | 'warning' | 'success' | 'info' | 'neutral'
+function StatusBadge({ tone = 'neutral', children }) {
+  return <span className={`status-badge status-badge--${tone}`}>{children}</span>
+}
+
+export default StatusBadge
