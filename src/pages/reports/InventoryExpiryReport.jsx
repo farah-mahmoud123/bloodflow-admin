@@ -65,6 +65,10 @@ function InventoryExpiryReport() {
               <h2>Available units over time</h2>
               <p className="panel__hint">Illustrative monthly snapshots · 01–30 Nov 2026</p>
               <svg className="ier__chart" viewBox={`-6 -6 ${CHART_WIDTH + 12} ${CHART_HEIGHT + 12}`} role="img" aria-label="Illustrative line chart of available units over time">
+                {/* Vertical axis line and the two dashed guide lines from the design */}
+                <line x1="0" y1="0" x2="0" y2={CHART_HEIGHT} stroke="#e2e8f0" strokeWidth="1" />
+                <line x1="0" y1="42" x2={CHART_WIDTH} y2="42" stroke="#cbd5e1" strokeWidth="1" strokeDasharray="5 5" />
+                <line x1="0" y1="78" x2={CHART_WIDTH} y2="78" stroke="#cbd5e1" strokeWidth="1" strokeDasharray="5 5" />
                 <polygon points={`0,${CHART_HEIGHT} ${points.join(' ')} ${CHART_WIDTH},${CHART_HEIGHT}`} fill="#fef2f2" />
                 <polyline points={points.join(' ')} fill="none" stroke="#a80f24" strokeWidth="2" />
                 {points.map((point) => {

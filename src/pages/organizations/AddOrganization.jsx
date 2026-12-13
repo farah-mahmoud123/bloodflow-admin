@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import PageHeader from '../../components/common/PageHeader'
 import { ORGANIZATION_TYPES } from '../../data/organizationsData'
+import { GOVERNORATES } from '../../utils/referenceData'
 import './AddOrganization.css'
 
 const EVIDENCE = [
@@ -12,7 +13,7 @@ const EVIDENCE = [
 
 const EMPTY_FORM = {
   legalName: '', type: '', licenseNumber: '', contactName: '',
-  contactEmail: '', contactPhone: '', city: '', address: '',
+  contactEmail: '', contactPhone: '', governorateId: '', city: '', address: '',
 }
 
 function AddOrganization() {
@@ -72,6 +73,15 @@ function AddOrganization() {
           </label>
           <label>Contact phone
             <input value={form.contactPhone} onChange={setField('contactPhone')} />
+          </label>
+          <label>Governorate
+            {/* Value is the backend Governorate Id; names come from the backend seed data (Arabic) */}
+            <select value={form.governorateId} onChange={setField('governorateId')}>
+              <option value="">Select governorate</option>
+              {GOVERNORATES.map((governorate) => (
+                <option key={governorate.id} value={governorate.id}>{governorate.name}</option>
+              ))}
+            </select>
           </label>
           <label>City / district
             <input value={form.city} onChange={setField('city')} />

@@ -1,0 +1,68 @@
+// Fictional demo data copied from the approved design (4 Inventory Record Details screens).
+// Keys match the record ids in inventoryData.js. recordId is null when the design says "not supplied".
+export const inventoryDetails = {
+  'inv-1': {
+    recordId: 'BF-INV-0082',
+    stockStatus: 'Low Stock', stockDetail: '24 recorded units vs demo threshold 25',
+    quantity: '24', quantityDetail: 'O+ Red Blood Cells',
+    facility: 'Nile', facilityDetail: 'Nile Blood Bank · illustrative demo',
+    expiry: '18 Dec', expiryDetail: '2026 · recorded expiry date',
+    summary: 'BF-INV-0082 · Nile Blood Bank · O+ Red Blood Cells · 24 recorded units. Configured demo minimum threshold: 25 units. Recorded expiry date: 18 Dec 2026.',
+    statusLine: 'Stock threshold status: Low Stock', tone: 'warn',
+    evidence: [
+      'Record ID: BF-INV-0082 · Source facility: Nile Blood Bank',
+      'Component: Red Blood Cells · Blood group: O+ · Recorded quantity: 24 units',
+      'Demo minimum threshold: 25 units · Low Stock · Expiry: 18 Dec 2026',
+    ],
+    source: 'Source: Illustrative inventory snapshot · 02 Dec 2026 · 10:42 AM',
+    snapshot: '02 Dec 2026, 10:42 AM',
+  },
+  'inv-2': {
+    recordId: null,
+    stockStatus: 'Expiring', stockDetail: 'Near expiry · 05 Dec 2026',
+    quantity: '8', quantityDetail: 'O+ Platelets',
+    facility: 'Al-Shifa', facilityDetail: 'Al-Shifa Medical Center · illustrative demo',
+    expiry: '05 Dec', expiryDetail: '2026 · recorded expiry date',
+    summary: 'Record ID not supplied in this demo. Al-Shifa Medical Center · O+ Platelets · 8 recorded units. Expiry: 05 Dec 2026. Source row status: Near Expiry. No minimum threshold value is supplied.',
+    statusLine: 'Source row status: Near Expiry', tone: 'warn',
+    evidence: [
+      'Record ID: Not supplied · Source facility: Al-Shifa Medical Center',
+      'Component: Platelets · Blood group: O+ · Recorded quantity: 8 units',
+      'Status: Near Expiry · Expiry: 05 Dec 2026 · Threshold value not supplied',
+    ],
+    source: 'Source: Illustrative inventory oversight table · 02 Dec 2026',
+    snapshot: '02 Dec 2026',
+  },
+  'inv-3': {
+    recordId: null,
+    stockStatus: 'Low Stock', stockDetail: 'Low Stock label · exact threshold not supplied',
+    quantity: '16', quantityDetail: 'A− Plasma',
+    facility: 'Nile', facilityDetail: 'Nile Blood Bank · illustrative demo',
+    expiry: '21 Dec', expiryDetail: '2026 · recorded expiry date',
+    summary: 'Record ID not supplied in this demo. Nile Blood Bank · A− Plasma · 16 recorded units. Expiry: 21 Dec 2026. Source row status: Low Stock; the exact minimum threshold is not supplied.',
+    statusLine: 'Source row status: Low Stock', tone: 'warn',
+    evidence: [
+      'Record ID: Not supplied · Source facility: Nile Blood Bank',
+      'Component: Plasma · Blood group: A− · Recorded quantity: 16 units',
+      'Status: Low Stock · Expiry: 21 Dec 2026 · Threshold value not supplied',
+    ],
+    source: 'Source: Illustrative inventory oversight table · 02 Dec 2026',
+    snapshot: '02 Dec 2026',
+  },
+  'inv-4': {
+    recordId: null,
+    stockStatus: 'Not set', stockDetail: 'No minimum threshold configured in this sample',
+    quantity: '3', quantityDetail: 'A− Red Blood Cells',
+    facility: 'Delta', facilityDetail: 'Delta Regional Blood Bank · illustrative demo',
+    expiry: '12 Dec', expiryDetail: '2026 · recorded expiry date',
+    summary: 'Record ID not supplied in this demo. Delta Regional Blood Bank · A− Red Blood Cells · 3 recorded units. Expiry: 12 Dec 2026. The source row has no configured minimum threshold.',
+    statusLine: 'Threshold status: Not set', tone: 'neutral',
+    evidence: [
+      'Record ID: Not supplied · Source facility: Delta Regional Blood Bank',
+      'Component: Red Blood Cells · Blood group: A− · Recorded quantity: 3 units',
+      'Status: Threshold not set · Expiry: 12 Dec 2026',
+    ],
+    source: 'Source: Illustrative inventory oversight table · 02 Dec 2026',
+    snapshot: '02 Dec 2026',
+  },
+}

@@ -16,6 +16,7 @@ import Users from '../pages/users/Users'
 import UserDetails from '../pages/users/UserDetails'
 import AddUser from '../pages/users/AddUser'
 import Inventory from '../pages/inventory/Inventory'
+import InventoryRecordDetails from '../pages/inventory/InventoryRecordDetails'
 import BloodRequests from '../pages/bloodRequests/BloodRequests'
 import RequestDetails from '../pages/bloodRequests/RequestDetails'
 import Transfers from '../pages/transfers/Transfers'
@@ -23,16 +24,11 @@ import TransferDetails from '../pages/transfers/TransferDetails'
 import Reports from '../pages/reports/Reports'
 import InventoryExpiryReport from '../pages/reports/InventoryExpiryReport'
 import AiInsightDetails from '../pages/reports/AiInsightDetails'
-import PlaceholderPage from '../pages/PlaceholderPage'
-
-// Screens not built yet; each one leaves this list when its part is delivered
-// Our own URL naming; the PDF defines screens, not URLs
-const pendingAdminRoutes = [
-  { path: 'inventory/:id', title: 'Inventory Details' },
-  { path: 'notifications', title: 'Notifications' },
-  { path: 'audit-logs', title: 'Audit Logs' },
-  { path: 'settings', title: 'Settings' },
-]
+import Notifications from '../pages/notifications/Notifications'
+import AlertDetails from '../pages/notifications/AlertDetails'
+import AuditLogs from '../pages/auditLogs/AuditLogs'
+import AuditEventDetails from '../pages/auditLogs/AuditEventDetails'
+import Settings from '../pages/settings/Settings'
 
 function AppRoutes() {
   return (
@@ -57,6 +53,7 @@ function AppRoutes() {
         <Route path="users/new" element={<AddUser />} />
         <Route path="users/:id" element={<UserDetails />} />
         <Route path="inventory" element={<Inventory />} />
+        <Route path="inventory/:id" element={<InventoryRecordDetails />} />
         <Route path="blood-requests" element={<BloodRequests />} />
         <Route path="blood-requests/:id" element={<RequestDetails />} />
         <Route path="transfers" element={<Transfers />} />
@@ -64,9 +61,11 @@ function AppRoutes() {
         <Route path="reports" element={<Reports />} />
         <Route path="reports/inventory-expiry" element={<InventoryExpiryReport />} />
         <Route path="reports/ai-stock-risk" element={<AiInsightDetails />} />
-        {pendingAdminRoutes.map(({ path, title }) => (
-          <Route key={path} path={path} element={<PlaceholderPage title={title} />} />
-        ))}
+        <Route path="notifications" element={<Notifications />} />
+        <Route path="notifications/:id" element={<AlertDetails />} />
+        <Route path="audit-logs" element={<AuditLogs />} />
+        <Route path="audit-logs/:id" element={<AuditEventDetails />} />
+        <Route path="settings" element={<Settings />} />
       </Route>
 
       {/* Temporary: the PDF has no "page not found" screen */}
