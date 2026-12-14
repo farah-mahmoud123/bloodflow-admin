@@ -1,0 +1,13 @@
+.dstate { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.dstate h2 { margin: 0; }
+.dstate .panel__hint { margin: 0; }
+.dstate__title--error { color: var(--color-danger); }
+.dstate__title--ok { color: var(--color-success); }
+.dstate--center { align-items: center; text-align: center; padding: 60px 16px; }
+.dstate__big { font-size: 24px; color: var(--color-danger); }
+
+.dstate__skeleton { width: 100%; display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
+.dstate__skeleton span { height: 12px; border-radius: 6px; background: #e8edf3; }
+.dstate__skeleton span:nth-child(2) { width: 80%; }
+.dstate__skeleton span:nth-child(3) { width: 90%; }
+.dstate__pill { width: 70px; height: 26px; border-radius: 6px; background: #e8edf3; margin: 8px 0; }

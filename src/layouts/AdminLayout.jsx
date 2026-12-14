@@ -2,9 +2,10 @@ import { useState } from 'react'
 import { NavLink, Link, Outlet } from 'react-router-dom'
 import {
   LayoutGrid, Building2, Users, Layers, ClipboardList, ArrowLeftRight,
-  ChartColumn, Bell, FileText, SlidersHorizontal, Search, Menu,
+  ChartColumn, Bell, FileText, SlidersHorizontal, Menu,
 } from 'lucide-react'
 import logo from '../assets/bloodflow-logo.jpeg'
+import GlobalSearch from './GlobalSearch'
 import './AdminLayout.css'
 
 const NAV_ITEMS = [
@@ -57,10 +58,7 @@ function AdminLayout() {
           <button type="button" className="menu-button" aria-label="Open menu" onClick={() => setMenuOpen(true)}>
             <Menu size={22} />
           </button>
-          <label className="topbar__search">
-            <Search size={16} aria-hidden="true" />
-            <input type="search" aria-label="Search" placeholder="Search organizations, users, records" />
-          </label>
+          <GlobalSearch />
           <Link to="/admin/notifications" className="topbar__notifications">
             <Bell size={16} aria-hidden="true" />
             8 unread

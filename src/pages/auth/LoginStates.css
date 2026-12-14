@@ -1,0 +1,4 @@
+.login-card input.is-invalid { border-color: var(--color-danger); }
+.login-card__alert { background: #fef2f2; color: var(--color-danger); font-size: 12px; padding: 8px 10px; border-radius: 6px; margin: 0 0 12px; }
+.login-card__readonly { font-size: 12px; color: var(--color-muted); margin: -8px 0 12px; }
+.login-card input[readonly] { background: var(--color-page); }

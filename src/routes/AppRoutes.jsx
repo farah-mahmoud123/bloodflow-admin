@@ -29,6 +29,7 @@ import AlertDetails from '../pages/notifications/AlertDetails'
 import AuditLogs from '../pages/auditLogs/AuditLogs'
 import AuditEventDetails from '../pages/auditLogs/AuditEventDetails'
 import Settings from '../pages/settings/Settings'
+import UiStandards from '../pages/uiStandards/UiStandards'
 
 function AppRoutes() {
   return (
@@ -66,6 +67,7 @@ function AppRoutes() {
         <Route path="audit-logs" element={<AuditLogs />} />
         <Route path="audit-logs/:id" element={<AuditEventDetails />} />
         <Route path="settings" element={<Settings />} />
+        <Route path="ui-standards/:section" element={<UiStandards />} />
       </Route>
 
       {/* Temporary: the PDF has no "page not found" screen */}
